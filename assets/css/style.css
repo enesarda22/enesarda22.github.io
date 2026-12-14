@@ -252,6 +252,7 @@ h2 {
   padding: 8px 0;
   border: 0;
   background: none;
+  -webkit-tap-highlight-color: transparent;
   font: inherit;
   color: #555;
   cursor: pointer;
