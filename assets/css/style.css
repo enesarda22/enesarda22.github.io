@@ -291,6 +291,11 @@ h2 {
   font-size: 13px;
 }
 
+@media (max-width: 480px) {
+  .pub-links { display: block; }
+  .pub-links .sep { display: none; }
+}
+
 /* ---------- Research Tracks ---------- */
 .track-thumb {
   display: block;
